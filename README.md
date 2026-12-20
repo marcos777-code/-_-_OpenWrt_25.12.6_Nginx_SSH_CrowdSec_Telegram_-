@@ -1,0 +1,2 @@
+# -_-_OpenWrt_25.12.6_Nginx_SSH_CrowdSec_Telegram_-
+Постквантовая_связка_OpenWrt_25.12.6_Nginx_SSH_CrowdSec_Telegram_доклад
